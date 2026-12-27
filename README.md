@@ -26,11 +26,13 @@
 
 
 
-![프로젝트 목표: football-lineup-web](docs/goals/goal.png)
+<p align="center">
+  <img src="best11.png" width="66%" alt="메인 페이지의 라인업 이미지">
+</p>
 
-
-
-<sub>AI 생성 개념도</sub>
+<p align="center">
+  <sub>메인 페이지에서 사용한 라인업 이미지</sub>
+</p>
 
 
 
@@ -148,11 +150,13 @@ Let visitors explore a football lineup through linked position pages and player 
 
 
 
-![Project goal: football-lineup-web](docs/goals/goal.png)
+<p align="center">
+  <img src="best11.png" width="66%" alt="Lineup on the main page">
+</p>
 
-
-
-<sub>AI-generated concept illustration</sub>
+<p align="center">
+  <sub>The image used on the original lineup page.</sub>
+</p>
 
 
 
